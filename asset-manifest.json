@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/zhike-demo/static/css/main.e6c13ad2.css",
+    "main.js": "/zhike-demo/static/js/main.8a67653c.js",
+    "static/js/453.b504257e.chunk.js": "/zhike-demo/static/js/453.b504257e.chunk.js",
+    "index.html": "/zhike-demo/index.html",
+    "main.e6c13ad2.css.map": "/zhike-demo/static/css/main.e6c13ad2.css.map",
+    "main.8a67653c.js.map": "/zhike-demo/static/js/main.8a67653c.js.map",
+    "453.b504257e.chunk.js.map": "/zhike-demo/static/js/453.b504257e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.8a67653c.js"
+  ]
+}
